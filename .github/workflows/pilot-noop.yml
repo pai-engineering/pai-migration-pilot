@@ -1,0 +1,12 @@
+name: pilot-noop
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  noop:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Echo
+        run: echo "pai-migration-pilot noop"
